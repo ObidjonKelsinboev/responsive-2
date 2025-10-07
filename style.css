@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 85%;
+    margin: 100px auto;
+}
+body{
+    background-color: #202C36;
+}
+
+.flag{
+  color: white;
+  background-color: #2B3844;
+  max-width: 264px;
+}
+
+.flag>h3{
+    text-align: center;
+    padding: 20px;
+}
+.flag img{
+    width: 264px;
+}
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+@media (max-width: 1024px) {
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+@media(max-width: 834px){
+    .header{
+       display: flex;
+       align-items: center;
+       flex-wrap: wrap;
+       justify-content: center;
+    }
+
+    
+}
